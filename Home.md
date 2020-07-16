@@ -17,3 +17,14 @@ function getValueFromArray(jsonArray, value) {
     });
     return arrayValue;
 }
+
+
+function getObjectFromArray(jsonArray, keyname, value) {
+    var jsonObject = null; //FIXME replace with empty jsonArray
+        _.each(jsonArray, (arrayItem) => {
+           if(_.get(arrayItem, keyname) === value) {
+               jsonObject = arrayItem;
+           }
+    });
+    return jsonObject;
+}
